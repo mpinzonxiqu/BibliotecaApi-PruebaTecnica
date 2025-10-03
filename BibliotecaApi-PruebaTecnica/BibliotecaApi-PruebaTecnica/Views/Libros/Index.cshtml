@@ -1,0 +1,29 @@
+﻿@model IEnumerable<BibliotecaMVC.Models.Libro>
+
+<h2>Lista de Libros</h2>
+
+<p>
+    <a asp-action="Create">Agregar Libro</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Precio</th>
+            <th>Stock</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var libro in Model)
+        {
+            <tr>
+                <td>@libro.Titulo</td>
+                <td>@libro.Autor</td>
+                <td>@libro.Precio</td>
+                <td>@libro.Stock</td>
+            </tr>
+        }
+    </tbody>
+</table>
